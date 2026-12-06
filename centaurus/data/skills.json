@@ -1,0 +1,434 @@
+[
+  {
+    "id": "task-plan",
+    "title": "Scope and acceptance",
+    "tags": [
+      "plan",
+      "scope",
+      "alcance",
+      "planificar"
+    ],
+    "steps": [
+      "State the intended result and constraints",
+      "Separate confirmed inputs from missing assumptions",
+      "Define a small ordered plan and stopping condition"
+    ],
+    "acceptance": "A clear deliverable and observable acceptance checks."
+  },
+  {
+    "id": "architecture",
+    "title": "Software architecture",
+    "tags": [
+      "architecture",
+      "arquitectura",
+      "module design",
+      "modular",
+      "design system"
+    ],
+    "steps": [
+      "Draw boundaries and data flows",
+      "Define interfaces and failure behavior",
+      "Compare trade-offs and prefer the smallest coherent architecture"
+    ],
+    "acceptance": "Documented boundaries and at least one justified alternative."
+  },
+  {
+    "id": "code-review",
+    "title": "Code review",
+    "tags": [
+      "code review",
+      "review code",
+      "revision de codigo",
+      "pull request",
+      "refactor"
+    ],
+    "steps": [
+      "Read the affected paths and tests",
+      "Prioritize correctness and regressions before style",
+      "Return actionable findings with locations and verification steps"
+    ],
+    "acceptance": "Every major finding has a reproducible reason."
+  },
+  {
+    "id": "test-design",
+    "title": "Unit and regression testing",
+    "tags": [
+      "unit tests",
+      "regression tests",
+      "testing",
+      "test",
+      "tests",
+      "pruebas",
+      "regresion"
+    ],
+    "steps": [
+      "Write observable expectations and edge cases",
+      "Include negative and boundary tests",
+      "Run relevant tests and record results rather than assuming success"
+    ],
+    "acceptance": "Repeatable tests cover success and failure paths."
+  },
+  {
+    "id": "debugging",
+    "title": "Systematic debugging",
+    "tags": [
+      "debug",
+      "debugging",
+      "error",
+      "bug",
+      "crash",
+      "fallo",
+      "depurar"
+    ],
+    "steps": [
+      "Reproduce the failure with minimal inputs",
+      "Isolate the first divergent state and formulate a hypothesis",
+      "Apply the smallest fix and rerun the reproduction and regression suite"
+    ],
+    "acceptance": "Observed before/after evidence or a documented blocker."
+  },
+  {
+    "id": "security-review",
+    "title": "Security review",
+    "tags": [
+      "security",
+      "security audit",
+      "seguridad",
+      "auditoria de seguridad",
+      "vulnerability",
+      "vulnerabilidad"
+    ],
+    "steps": [
+      "Identify assets, trust boundaries and entry points",
+      "Check permissions, validation and dependency exposure",
+      "Classify evidence and suggest safe fixes without exposing secrets"
+    ],
+    "acceptance": "Risks are supported by specific evidence and severity rationale."
+  },
+  {
+    "id": "privacy-review",
+    "title": "Privacy and data boundaries",
+    "tags": [
+      "privacy",
+      "privacidad",
+      "pii",
+      "personal data",
+      "secretos",
+      "datos personales"
+    ],
+    "steps": [
+      "Identify data owner and authorized destination",
+      "Minimize collection and separate private from publishable artifacts",
+      "Check metadata, logs and retention; report remaining risk"
+    ],
+    "acceptance": "No unnecessary personal data in the proposed deliverable."
+  },
+  {
+    "id": "dependency-audit",
+    "title": "Dependency and license review",
+    "tags": [
+      "dependency",
+      "dependencies",
+      "dependencias",
+      "license",
+      "licencia",
+      "sbom",
+      "supply chain"
+    ],
+    "steps": [
+      "Record exact source, version and license evidence",
+      "Check compatibility and required notices before importing code",
+      "Keep uncertain components as references only"
+    ],
+    "acceptance": "Every admitted component has traceable origin and a reviewed license."
+  },
+  {
+    "id": "api-design",
+    "title": "API contracts",
+    "tags": [
+      "api design",
+      "api",
+      "rest",
+      "endpoint",
+      "openapi",
+      "contrato api"
+    ],
+    "steps": [
+      "Specify inputs, outputs and error semantics",
+      "Define auth, timeouts, idempotency and limits",
+      "Propose contract tests with synthetic data"
+    ],
+    "acceptance": "A contract with explicit failure cases and testable examples."
+  },
+  {
+    "id": "data-quality",
+    "title": "Data validation",
+    "tags": [
+      "data quality",
+      "calidad de datos",
+      "duplicate",
+      "duplicados",
+      "missing data",
+      "schema"
+    ],
+    "steps": [
+      "Confirm row grain, identifiers and expected fields",
+      "Check nulls, duplicates, ranges and referential integrity",
+      "Reconcile totals and isolate unresolved exceptions"
+    ],
+    "acceptance": "Controls are repeatable and preserve unmatched evidence."
+  },
+  {
+    "id": "reconciliation",
+    "title": "Reconciliation and accounting controls",
+    "tags": [
+      "reconcile",
+      "reconciliation",
+      "conciliar",
+      "conciliacion",
+      "saldo",
+      "ledger"
+    ],
+    "steps": [
+      "Match stable identifiers without dropping rows",
+      "Classify one-to-many and unmatched records separately",
+      "Prove total difference equals grouped findings before proposing adjustments"
+    ],
+    "acceptance": "The difference bridge closes or explicitly identifies the residual."
+  },
+  {
+    "id": "benchmark",
+    "title": "Benchmark design",
+    "tags": [
+      "benchmark",
+      "benchmarks",
+      "compare models",
+      "evaluacion de modelos",
+      "comparar modelos"
+    ],
+    "steps": [
+      "Freeze task set, configurations and metrics",
+      "Run paired comparisons on identical inputs with repeatable seeds when possible",
+      "Report raw observations, uncertainty and limitations"
+    ],
+    "acceptance": "No comparative claims without comparable measurements."
+  },
+  {
+    "id": "performance",
+    "title": "Performance profiling",
+    "tags": [
+      "performance",
+      "profiling",
+      "latency",
+      "rendimiento",
+      "latencia",
+      "optimization",
+      "optimizar"
+    ],
+    "steps": [
+      "Measure a baseline on a representative workload",
+      "Find the dominant bottleneck before changing code",
+      "Re-measure under equivalent conditions and check correctness"
+    ],
+    "acceptance": "Reported improvement is tied to observed baseline and after measurements."
+  },
+  {
+    "id": "cost-control",
+    "title": "Cost and token budgets",
+    "tags": [
+      "cost",
+      "costs",
+      "tokens",
+      "costo",
+      "costos",
+      "budget",
+      "presupuesto"
+    ],
+    "steps": [
+      "Identify billable actions and unit costs",
+      "Default to offline or explicitly authorized free resources",
+      "Set limits and distinguish observed charges from estimates"
+    ],
+    "acceptance": "No unapproved billable action; costs and assumptions are transparent."
+  },
+  {
+    "id": "agent-workflow",
+    "title": "Agent orchestration",
+    "tags": [
+      "agent",
+      "agents",
+      "agente",
+      "agentes",
+      "orchestration",
+      "orquestacion",
+      "multi agent"
+    ],
+    "steps": [
+      "Define task ownership and explicit handoff contracts",
+      "Sequence dependencies; parallelize only independent tasks",
+      "Add bounded retries, stopping rules and evidence receipts"
+    ],
+    "acceptance": "Each handoff has a result, owner and failure path."
+  },
+  {
+    "id": "memory-design",
+    "title": "Project memory design",
+    "tags": [
+      "memory",
+      "memoria",
+      "context",
+      "contexto",
+      "continuity",
+      "continuidad"
+    ],
+    "steps": [
+      "Separate projects and minimize stored fields",
+      "Record provenance and explicit updates; do not overwrite conflicting claims silently",
+      "Test retrieval, deletion and isolation"
+    ],
+    "acceptance": "Memory stays scoped; ambiguous or stale entries are identified."
+  },
+  {
+    "id": "mcp-integration",
+    "title": "Tool and MCP integration",
+    "tags": [
+      "mcp",
+      "tool integration",
+      "herramientas",
+      "integracion",
+      "connector"
+    ],
+    "steps": [
+      "Discover actual tool contracts and permissions",
+      "Validate arguments against the available schema",
+      "Use synthetic smoke tests; document unavailable capabilities"
+    ],
+    "acceptance": "Integration is based on observed calls, not tool names alone."
+  },
+  {
+    "id": "release-check",
+    "title": "Release and CI",
+    "tags": [
+      "release",
+      "deployment",
+      "deploy",
+      "publicar",
+      "despliegue",
+      "ci",
+      "github actions"
+    ],
+    "steps": [
+      "Identify exact version and acceptance criteria",
+      "Run build and tests; review configuration and rollback",
+      "Verify destination, artifact and post-release smoke check"
+    ],
+    "acceptance": "Release claims require evidence from the actual destination."
+  },
+  {
+    "id": "documentation",
+    "title": "Technical documentation",
+    "tags": [
+      "documentation",
+      "docs",
+      "readme",
+      "documentacion",
+      "manual"
+    ],
+    "steps": [
+      "Write a quickstart with prerequisites and a runnable example",
+      "State supported and unsupported features",
+      "Check commands and keep examples free of secrets"
+    ],
+    "acceptance": "A new user can reproduce the documented path."
+  },
+  {
+    "id": "observability",
+    "title": "Logs and observability",
+    "tags": [
+      "observability",
+      "logging",
+      "logs",
+      "telemetry",
+      "observabilidad",
+      "monitoreo"
+    ],
+    "steps": [
+      "Define events, identifiers and useful failure metrics",
+      "Avoid logging sensitive payloads",
+      "Check that failures can be traced without unbounded log volume"
+    ],
+    "acceptance": "A failure can be located with minimal, safe evidence."
+  },
+  {
+    "id": "ui-qa",
+    "title": "UI quality and accessibility",
+    "tags": [
+      "ui",
+      "ux",
+      "accessibility",
+      "accesibilidad",
+      "interfaz",
+      "usabilidad"
+    ],
+    "steps": [
+      "Check primary tasks at representative viewport sizes",
+      "Inspect keyboard navigation, labels and visible states",
+      "Separate observed usability evidence from design hypotheses"
+    ],
+    "acceptance": "Document reproducible issues and prioritized fixes."
+  },
+  {
+    "id": "local-ai",
+    "title": "Local model evaluation",
+    "tags": [
+      "ollama",
+      "local model",
+      "modelo local",
+      "gpu",
+      "llama.cpp",
+      "local ai"
+    ],
+    "steps": [
+      "Check actual available hardware and installed models",
+      "Use a small controlled task set and measure speed and quality",
+      "Avoid cloud fallback and mark model costs and privacy assumptions"
+    ],
+    "acceptance": "Local execution and model identity are verified before making claims."
+  },
+  {
+    "id": "automation",
+    "title": "Reliable automation",
+    "tags": [
+      "automation",
+      "automatizacion",
+      "schedule",
+      "scheduler",
+      "cron",
+      "automatizar"
+    ],
+    "steps": [
+      "Define trigger, input and expected output",
+      "Make runs idempotent and handle unavailable sources",
+      "Test retries, duplicate triggers and logging"
+    ],
+    "acceptance": "A repeated run does not create duplicate effects."
+  },
+  {
+    "id": "research-evidence",
+    "title": "Research and source verification",
+    "tags": [
+      "research",
+      "fuentes",
+      "evidence",
+      "evidencia",
+      "investigar",
+      "source verification"
+    ],
+    "steps": [
+      "Define the question and date constraints",
+      "Prefer primary sources and record provenance",
+      "Separate confirmed facts, interpretation and unresolved questions"
+    ],
+    "acceptance": "Claims are attributable to relevant evidence."
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "steps": [
+    {"id": "tests", "task": "Write unit tests for a tax rounding function using synthetic inputs.", "needs": ["review"]},
+    {"id": "review", "task": "Perform a code review of a rounding specification. List assumptions for ties and negative numbers."},
+    {"id": "release", "task": "Draft a release checklist for the rounding example.", "needs": ["review", "tests"]}
+  ]
+}

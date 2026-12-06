@@ -1,0 +1,12 @@
+[
+  {
+    "id": "rounding-tests",
+    "title": "Rounding tests",
+    "tags": ["bankers rounding", "redondeo bancario"],
+    "steps": [
+      "Specify tie handling before writing test cases.",
+      "Cover negative values and compare against Decimal inputs."
+    ],
+    "acceptance": "A repeatable test table includes ties on each side of zero."
+  }
+]

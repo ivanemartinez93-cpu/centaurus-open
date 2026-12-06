@@ -1,0 +1,502 @@
+[
+  {
+    "url": "https://github.com/tree-sitter/tree-sitter",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/universal-ctags/ctags",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/jendrikseipp/vulture",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/seddonym/import-linter",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/fpgmaas/deptry",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/rubik/radon",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/pre-commit/pre-commit",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/dandavison/delta",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/jqlang/jq",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/mikefarah/yq",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/pytest-dev/pytest-xdist",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/pytest-dev/pytest-timeout",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/pytest-dev/pytest-mock",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/tox-dev/tox",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/getmoto/moto",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/wiremock/wiremock",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/pact-foundation/pact-python",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/google/atheris",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/robotframework/robotframework",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/adamchainz/pytest-randomly",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/anchore/syft",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/sigstore/cosign",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/ossf/scorecard",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/open-policy-agent/opa",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/bridgecrewio/checkov",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/aquasecurity/trivy",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/in-toto/in-toto",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/DependencyTrack/dependency-track",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/zaproxy/zaproxy",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/hadolint/hadolint",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/fastapi/fastapi",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/encode/httpx",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/lundberg/respx",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/jd/tenacity",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/stoplightio/spectral",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/openapi-generators/openapi-python-client",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/openapi-ts/openapi-typescript",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/Redocly/redocly-cli",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/getsentry/responses",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/aio-libs/aiohttp",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/apache/arrow",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/dbt-labs/dbt-core",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/dlt-hub/dlt",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/sqlfluff/sqlfluff",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/tobymao/sqlglot",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/pyjanitor-devs/pyjanitor",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/frictionlessdata/frictionless-py",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/Nixtla/statsforecast",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/sktime/sktime",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/evidence-dev/evidence",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/ocrmypdf/OCRmyPDF",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/tesseract-ocr/tesseract",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/jsvine/pdfplumber",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/py-pdf/pypdf",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/camelot-dev/camelot",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/pikepdf/pikepdf",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/jgm/pandoc",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/microsoft/markitdown",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/Unstructured-IO/unstructured",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/Kozea/WeasyPrint",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/vllm-project/vllm",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/mlc-ai/mlc-llm",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/qdrant/qdrant",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/qdrant/fastembed",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/chroma-core/chroma",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/dottxt-ai/outlines",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/guidance-ai/guidance",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/567-labs/instructor",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/BerriAI/litellm",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/confident-ai/deepeval",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/explodinggradients/ragas",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/stanfordnlp/dspy",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/mlflow/mlflow",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/evidentlyai/evidently",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/guardrails-ai/guardrails",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/protectai/llm-guard",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/UKGovernmentBEIS/inspect_evals",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/plasma-umass/scalene",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/bloomberg/memray",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/psf/pyperf",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/google/perfetto",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/prometheus/prometheus",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/grafana/grafana",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/grafana/loki",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/go-task/task",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/rclone/rclone",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/dagger/dagger",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/storybookjs/storybook",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/vitest-dev/vitest",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/mswjs/msw",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/testing-library/react-testing-library",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/GoogleChrome/web-vitals",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/appium/appium",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/cashapp/paparazzi",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/takahirom/roborazzi",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/square/leakcanary",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  },
+  {
+    "url": "https://github.com/android/testing-samples",
+    "status": "candidate",
+    "license_status": "unreviewed"
+  }
+]

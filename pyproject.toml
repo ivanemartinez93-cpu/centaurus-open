@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "centaurus-open"
+version = "0.2.0"
+description = "Offline skill routing and portable AI agent handoffs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+centaurus = "centaurus.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["centaurus*"]
+
+[tool.setuptools.package-data]
+centaurus = ["data/*.json"]
